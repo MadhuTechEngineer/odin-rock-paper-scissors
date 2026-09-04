@@ -3,10 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Roshambo</title>
+    <style>
+        body {
+            background-color: #F9F9FB;
+            color: #1A1A1E;
+            font-family: "Comic Sans MS", "Curlz MT", fantasy;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        main {
+            background-color: #3B82F6;
+            border: 6px solid #1A1A1E;
+            border-radius: 15px;
+            width: 400px;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            flex: 0 1 auto;
+        }
+
+        .btn {
+            border: 2px solid #1A1A1E;
+            border-radius: 10px;
+            background: none;
+            font-size: 59px;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .btn:hover {
+            background-color: #71a6fa;
+            padding: 1px;
+        }
+
+        .user-choice {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .display-result {
+            flex: 1;
+            display: flex;
+            justify-content: stretch;
+        }
+
+        .computer, .human {
+            flex: 1;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .result-block {
+            height: 50px;
+            padding: 8px;
+        }
+
+        .score {
+            font-weight: 700;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        #computerChoice, #humanChoice {
+            margin-bottom: 50px;
+        }
+
+        .score.computer, .score.human {
+            font-weight: normal;
+        }
+    </style>
 </head>
 <body>
-    
+    <main>
+        <h1>Roshambo</h1>
+        <div class="display-result">
+            <div class="computer">
+                <p>Computer</p>
+                <p id="computerChoice">-</p>
+                <p class="score">Score</p>
+                <p class="score computer">0</p>
+            </div>
+            <div class="human">
+                <p>You</p>
+                <p id="humanChoice">-</p>
+                <p class="score">Score</p>
+                <p class="score human">0</p>
+            </div>
+        </div>
+        <div class="result-block">
+            <p class="result">-</p>
+        </div>
+        <div class="user-choice">
+            <button class="btn rock" title="Rock">✊</button>
+            <button class="btn paper" title="Paper">✋</button>
+            <button class="btn scissors" title="Scissors">✌️</button>
+        </div>
+    </main>
+    <p>First to score 5, wins!</p>
+
     <script src="scripts.js"></script>
 </body>
-</html>~~
+</html>
